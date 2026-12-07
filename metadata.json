@@ -1,0 +1,6 @@
+{
+  "name": "WORLDKIT",
+  "description": "WORLDKIT — One World. One Platform. Global AI-powered digital tools, live world information, learning resources, and intelligent assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
